@@ -1,0 +1,17 @@
+# Local credentials and service state
+/service.json
+.env
+.env.*
+!.env.example
+
+# Installed plugins
+node_modules/
+
+# Local tool caches and logs
+/.cache/
+/.codegraph/
+/.serena/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log

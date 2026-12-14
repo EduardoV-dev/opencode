@@ -1,0 +1,96 @@
+{
+  "skills": {
+    "ev-api-contracts": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "cc716cc082b893346eae4ebdb21a03d886d8904e71407564a07c5bc3ab8147da",
+      "skillPath": "skills/ev-api-contracts/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-code-rules": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "633fdb41c81e5befc219bb704adcfb38159caf5d8a3dd7e9b3e77617f9b0c961",
+      "skillPath": "skills/ev-code-rules/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-code-simplification": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "2d355f812d5e3292081f69d587ebc6df2d8ac18dc88b69b3dcee16950162b0b3",
+      "skillPath": "skills/ev-code-simplification/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-coding-standards": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "57ad9da774015b5847b305a145c595ee2ec1ead3088b9b421afe238370fa531f",
+      "skillPath": "skills/ev-coding-standards/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-cognitive-doc-design": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "3020813f620954e87a40931a45b15d41cb345e443e05025a33712c96dea6ae40",
+      "skillPath": "skills/ev-cognitive-doc-design/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-dead-code": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "0c4e04e3a0f67a824ac3efd891ae9670ab7e49a516febb4f6f24f1471448d12e",
+      "skillPath": "skills/ev-dead-code/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-nestjs-rules": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "bcea8df1a2609c00cf55b1232946a7da7541e4a3dc56a73c104dd77c2eec9406",
+      "skillPath": "skills/ev-nestjs-rules/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-nextjs-rules": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "47055ac112a9514df9889ed297acdc534e7b9a26ef4f3b72d0efa0a6f92dd4c7",
+      "skillPath": "skills/ev-nextjs-rules/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-postgres": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "7bad9cc2791806577e1142dc2a139e790639c2bca7eac94ccaf86e65e84758a1",
+      "skillPath": "skills/ev-postgres/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-project-setup": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "af67f770f7beb3dadcd35c31131cb053edf857e6d49c943889716315e11eaa2a",
+      "skillPath": "skills/ev-project-setup/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-react-rules": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "290a79ac0687e5cb54312f086b9e68638809d2b333538e7849387b871640f598",
+      "skillPath": "skills/ev-react-rules/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-typescript-rules": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "68fe9b355bb8a5a664168e340acd1d7090eb575631af803e318508f59a2419e3",
+      "skillPath": "skills/ev-typescript-rules/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    },
+    "ev-work-unit-commits": {
+      "commit": "79f80bca8bca03b47025467a809803cf63bf633e",
+      "computedHash": "9bb5e83e273c06e215c56e4e4ee91c1e6c3a8b80ba7cfc5f4203da5b18a0f2cc",
+      "skillPath": "skills/ev-work-unit-commits/SKILL.md",
+      "source": "EduardoV-dev/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

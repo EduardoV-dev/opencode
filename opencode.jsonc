@@ -1,0 +1,100 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "build",
+  "share": "disabled",
+  "skills": ["~/.config/opencode/.agents/skills"],
+  "instructions": ["~/.config/opencode/.agents/skills/i-have-adhd/SKILL.md"],
+  "agent": {
+    "build": {
+      "permission": {
+        "edit": "allow",
+        "external_directory": "allow",
+        "bash": {
+          "*": "allow",
+          "rm -*r*": "ask",
+          "rm -*R*": "ask",
+          "sudo rm -*r*": "ask",
+          "sudo rm -*R*": "ask",
+          "git *push* --force*": "ask",
+          "git *push* -f*": "ask",
+          "git *push* -?f*": "ask",
+          "git *reset* --hard*": "ask",
+          "git *clean* -?f*": "ask",
+          "git *clean* -f*": "ask"
+        }
+      }
+    },
+    "general": { "disable": true },
+    "explore": { "disable": true }
+  },
+  "agents": {
+    "plan": {
+      "description": "Read-only research and planning. Present plans in chat.",
+      "permissions": [
+        // Allow specific inspection tools; stock Plan also permits plan-file edits.
+        { "action": "*", "resource": "*", "effect": "deny" },
+        { "action": "read", "resource": "*", "effect": "allow" },
+        { "action": "glob", "resource": "*", "effect": "allow" },
+        { "action": "grep", "resource": "*", "effect": "allow" },
+        { "action": "list", "resource": "*", "effect": "allow" },
+        { "action": "external_directory", "resource": "*", "effect": "ask" },
+        { "action": "question", "resource": "*", "effect": "allow" },
+        { "action": "webfetch", "resource": "*", "effect": "allow" },
+        { "action": "websearch", "resource": "*", "effect": "allow" },
+        { "action": "codegraph_codegraph_explore", "resource": "*", "effect": "allow" },
+        { "action": "context7_resolve-library-id", "resource": "*", "effect": "allow" },
+        { "action": "context7_query-docs", "resource": "*", "effect": "allow" },
+        { "action": "engram_mem_search", "resource": "*", "effect": "allow" },
+        { "action": "engram_mem_context", "resource": "*", "effect": "allow" },
+        { "action": "engram_mem_get_observation", "resource": "*", "effect": "allow" },
+        { "action": "skill", "resource": "ponytail", "effect": "allow" },
+        { "action": "skill", "resource": "humanizer", "effect": "allow" },
+        { "action": "skill", "resource": "i-have-adhd", "effect": "allow" },
+        { "action": "skill", "resource": "grill-me", "effect": "allow" },
+        { "action": "skill", "resource": "grilling", "effect": "allow" },
+        { "action": "skill", "resource": "codebase-design", "effect": "allow" },
+        { "action": "skill", "resource": "domain-modeling", "effect": "allow" },
+        { "action": "skill", "resource": "improve-codebase-architecture", "effect": "allow" },
+        { "action": "skill", "resource": "thermo-nuclear-code-quality-review", "effect": "allow" }
+      ]
+    }
+  },
+  "mcp": {
+    "playwright": {
+      "type": "local",
+      "enabled": true,
+      "command": [
+        "bash",
+        "-lc",
+        "exec npx -y @playwright/mcp --cdp-endpoint \"http://$(ip -4 route show default | awk 'NR == 1 { print $3 }'):9222\""
+      ]
+    },
+    "context7": {
+      "type": "remote",
+      "enabled": true,
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "engram": {
+      "type": "local",
+      "command": ["/home/linuxbrew/.linuxbrew/bin/engram", "mcp", "--tools=agent"]
+    },
+    "serena": {
+      "type": "local",
+      "enabled": true,
+      "command": [
+        "uvx", "--from", "serena-agent", "serena", "start-mcp-server",
+        "--project-from-cwd", "--context", "agent", "--open-web-dashboard", "False"
+      ]
+    },
+    "headroom": {
+      "type": "local",
+      "enabled": true,
+      "command": ["/home/eduardovdev/.local/bin/headroom", "mcp", "serve"]
+    },
+    "codegraph": {
+      "type": "local",
+      "enabled": true,
+      "command": ["codegraph", "serve", "--mcp"]
+    }
+  }
+}

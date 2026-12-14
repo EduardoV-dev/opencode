@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@opencode-ai/plugin": "1.19.6",
+    "opencode-subagent-statusline": "2.1.1"
+  }
+}
